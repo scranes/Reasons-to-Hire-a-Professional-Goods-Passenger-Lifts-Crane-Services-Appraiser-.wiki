@@ -1,7 +1,9 @@
 # **Reasons to Hire a Professional Goods & Passenger Lifts Crane Services Appraiser**
 ![](http://www.scranes.net/wp-content/uploads/2016/04/goods_lift_1.jpg)
 
-There are so many cases of crane and lifts getting accidents and people getting injured and property damaged. This is something that can be minimized if safety regulations and good maintenance practices are implemented. To check whether your lifts and cranes are in good shape, you need to hire a <a title="goods cum passenger lifts" href="http://www.scranes.net/products/goods-cum-passenger-lifts/" target="_blank">goods cum passenger lifts</a> crane services appraiser.   Instead of just hiring anyone, it is important that you hire a professional to carry out an appraisal. Here is why.
+There are so many cases of crane and lifts getting accidents and people getting injured and property damaged. This is something that can be minimized if safety regulations and good maintenance practices are implemented. To check whether your lifts and cranes are in good shape, you need to hire a <a title="goods cum passenger lifts" href="http://www.scranes.net/products/goods-cum-passenger-lifts/" target="_blank">goods cum passenger lifts</a> crane services appraiser.   
+
+Instead of just hiring anyone, it is important that you hire a professional to carry out an appraisal. Here is why.
 
 <strong>1. Knowledgeable </strong>
 
